@@ -1,8 +1,8 @@
 class AppleGpuHostd < Formula
   desc "macOS Metal GPU host daemon for Kubernetes DRA without an extra VM"
   homepage "https://github.com/jjang-go/apple-gpu-k8s-driver"
-  url "https://github.com/jjang-go/apple-gpu-k8s-driver/releases/download/v0.1.0/apple-gpu-hostd_0.1.0_darwin_arm64.tar.gz"
-  sha256 "e89b6355187516ecda225c7e995fa5bfdb9adc54da965c38a47e817d53546933"
+  url "https://github.com/jjang-go/apple-gpu-k8s-driver/releases/download/v0.2.0/apple-gpu-hostd_0.2.0_darwin_arm64.tar.gz"
+  sha256 "46a71c3c58db5eabd1063da68efa23a8882efe255ca9b892e450f2005cb4d503"
   license "Apache-2.0"
 
   depends_on :macos
@@ -10,6 +10,7 @@ class AppleGpuHostd < Formula
 
   def install
     bin.install "apple-gpu-hostd"
+    bin.install "rpc-server" if File.exist?("rpc-server")
   end
 
   def caveats
