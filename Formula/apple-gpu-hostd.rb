@@ -1,8 +1,8 @@
 class AppleGpuHostd < Formula
   desc "macOS Metal GPU host daemon for Kubernetes DRA without an extra VM"
   homepage "https://github.com/jjang-go/apple-gpu-k8s-driver"
-  url "https://github.com/jjang-go/apple-gpu-k8s-driver/releases/download/v0.2.0/apple-gpu-hostd_0.2.0_darwin_arm64.tar.gz"
-  sha256 "46a71c3c58db5eabd1063da68efa23a8882efe255ca9b892e450f2005cb4d503"
+  url "https://github.com/jjang-go/apple-gpu-k8s-driver/releases/download/v0.3.0/apple-gpu-hostd_0.3.0_darwin_arm64.tar.gz"
+  sha256 "3e52135f241cd58a86dfeb1031591ed7067be3072109984cddfea6d80268099a"
   license "Apache-2.0"
 
   depends_on :macos
